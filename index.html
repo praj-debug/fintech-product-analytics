@@ -161,7 +161,26 @@
     @media(max-width:560px){.wrap{width:min(100% - 28px,1160px)}.experience-heading{flex-direction:column}.experience-domain{text-align:left}nav{align-items:stretch;flex-direction:column;gap:10px;padding:16px 0}.wordmark{padding:4px 0}.navlinks{justify-content:flex-start;gap:6px;flex-wrap:wrap}.navlinks a{min-height:38px;padding:7px 10px;background:#fff;border-color:var(--line);font-size:.82rem}.hero{padding:42px 0}.grid{grid-template-columns:1fr}.thumb{height:210px}.section-head{display:block}.steps{grid-template-columns:repeat(2,1fr)}.contact{align-items:flex-start;flex-direction:column;padding:25px}.contact .actions{width:100%}.contact .btn{width:100%}.brand-card{grid-template-columns:1fr}.brand-image img{min-height:190px;height:190px}.skillgrid,.skillgrid.extended,.capability-list,.subbrand-grid{grid-template-columns:1fr}.swot-grid{grid-template-columns:1fr}.actions .btn{min-height:48px}.cardbody{padding:18px}}
       .build-credit{font-size:.78rem!important;color:#527267!important;border-top:1px solid var(--line);padding-top:12px;margin-top:auto!important;margin-bottom:8px!important}
   
-    </style>
+    
+    /* Visual refinement: palette, navigation contrast and balanced hero */
+    :root{--ink:#19332b;--muted:#586b62;--paper:#f5f6f1;--green:#193f35;--lime:#d8e6a5;--line:#e2e7df;--white:#fff}
+    nav{gap:18px;padding:20px 0}
+    .wordmark{font-size:.88rem;color:var(--green);letter-spacing:.1em}
+    .navlinks{font-size:.86rem;color:#52675d;gap:3px}
+    .navlinks a{padding:7px 10px;color:#52675d;min-height:38px}
+    .navlinks a:hover,.navlinks a:focus-visible{color:var(--green);background:#e8eee6;border-color:#cad8cc}
+    .hero{padding:64px 0 58px;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:42px;align-items:center}
+    h1{font-size:clamp(2.6rem,4.1vw,4.25rem);line-height:1.04;letter-spacing:-.045em;color:var(--green);max-width:680px;margin:18px 0 20px}
+    .lead{font-size:1.08rem;line-height:1.7;color:#4c5d55;max-width:610px}
+    .hero-art{min-height:340px;background:#e9eee7;border-color:#d7e0d7;box-shadow:0 14px 30px #193f3512;border-radius:22px}
+    .hero-art img{min-height:340px;background:#e9eee7}
+    .hero-note{background:rgba(245,246,241,.96);color:var(--green);border:1px solid #dfe6dc;box-shadow:0 8px 24px #193f3510}
+    .chip{background:#edf2e6;border-color:#d9e2d5;color:#355448}
+    .btn.primary{background:var(--green);border-color:var(--green);color:#fff}
+    @media(min-width:851px){.hero>div:first-child{max-width:680px}.hero-art{min-height:380px}.hero-art img{min-height:380px}}
+    @media(max-width:1100px){.navlinks{font-size:.8rem}.navlinks a{padding:6px 8px}.hero{gap:28px}h1{font-size:clamp(2.5rem,4.3vw,3.7rem)}}
+
+  </style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"Prajakta Mane","url":"https://www.linkedin.com/in/prajaktamane114/","email":"prajaktamane114@gmail.com","sameAs":["https://www.linkedin.com/in/prajaktamane114/","https://github.com/praj-debug"],"jobTitle":"FinTech Product Operations and Product Analytics"}
   </script>
