@@ -101,13 +101,21 @@ footer{border-top:1px solid var(--line);padding:24px 0 36px;color:var(--muted);f
 @media(max-width:850px){nav{align-items:flex-start;flex-direction:column;gap:10px}.navlinks{justify-content:flex-start}.grid,.capability-list,.subbrand-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:45px 0 36px}.section-head,.subbrand-heading,.contact{display:block}.section-intro{max-width:100%;margin-top:8px}.method{grid-template-columns:1fr}.contact .actions{margin-top:16px!important}}
 @media(max-width:560px){.wrap{width:calc(100% - 30px)}.grid,.capability-list,.subbrand-grid,.impact-grid{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.founder-feature,.experience-item,.impact-card,.contact{padding:17px}.navlinks{gap:6px 13px}section{padding:30px 0}.hero{padding:32px 0}.thumb{height:165px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.founder-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.founder-grid .founder-feature{display:flex;flex-direction:column;align-items:flex-start}
+.founder-grid h3{font-size:1.35rem;margin:10px 0 14px}
+.founder-list{padding-left:20px;margin:0 0 16px;color:var(--muted);font-size:.94rem}
+.founder-list li{margin:6px 0}
+.founder-grid .actions{margin-top:auto;padding-top:8px}
+@media(max-width:680px){.founder-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
   <main class="wrap">
     <nav aria-label="Main navigation">
       <a class="wordmark" href="#top" style="text-decoration:none">PRAJAKTA MANE</a>
-      <div class="navlinks"><a href="profile.html">Professional Profile ↗</a><a href="#skills">What I bring</a><a href="#about">Experience</a><a href="#professional-impact">Impact</a><a href="#work">Case studies</a><a href="#selected-product-builds">Product builds</a><a href="#additional-work">Additional work</a><a href="education-loan-tools/">Loan tools</a><a href="#founder-work">RupeeRani</a><a href="#side-quest">Side Quest</a><a href="#contact">Contact</a></div>
+      <div class="navlinks"><a href="profile.html">Professional Profile ↗</a><a href="#skills">What I bring</a><a href="#about">Experience</a><a href="#professional-impact">Impact</a><a href="#work">Case studies</a><a href="#selected-product-builds">Product builds</a><a href="#additional-work">Additional work</a><a href="education-loan-tools/">Loan tools</a><a href="#founder-work">Founder projects</a><a href="#contact">Contact</a></div>
     </nav>
     <header class="hero" id="top">
       <div>
@@ -222,46 +230,36 @@ footer{border-top:1px solid var(--line);padding:24px 0 36px;color:var(--muted);f
     </section>
 
 
-    <section id="founder-work">
-      <div class="founder-feature">
-        
-        <div class="founder-feature-copy">
-          <div class="eyebrow">Founder project · Financial education</div>
-          <h2>RupeeRani</h2>
-          <p class="founder-lead">The home for practical money knowledge.</p>
-          <p>An independent financial-education initiative making money, financial products and everyday decisions easier to understand.</p>
-          <div class="actions"><a class="btn primary" href="case-studies/rupeerani.html">Explore RupeeRani ↗</a><a class="btn" href="https://github.com/praj-debug/Rupeerani" target="_blank" rel="noreferrer">View on GitHub ↗</a></div>
-        </div>
-      </div>
-      <div class="subbrand-heading"><div><div class="eyebrow">Under the RupeeRani umbrella</div><h3>Explore the workstreams</h3></div><p class="section-intro">Smaller projects, each with its own focus and page.</p></div>
-      <div class="subbrand-grid">
-        <a class="subbrand-card" href="https://github.com/praj-debug/fintech-product-analytics/tree/main/product-case-study/04-stockrani-founder-journey" target="_blank" rel="noreferrer">
-          
-          <div><span class="tag">Personal finance</span><h3>StockRani</h3><p>Budgeting, saving, credit, debt, banking, investing and financial decisions for beginners.</p><span class="subbrand-link">Explore StockRani ↗</span></div>
-        </a>
-        <article class="subbrand-card">
-          
-          <div><span class="tag">Career resources</span><h3>StockRani Studio</h3><p>Practical career and professional resources for students, graduates and early-career professionals.</p><span class="status-label">Planned workstream</span></div>
+    <section id="founder-work" aria-labelledby="founder-heading">
+      <div class="section-head"><div><h2 id="founder-heading">Founder projects</h2></div></div>
+      <div class="founder-grid">
+        <article class="founder-feature">
+          <div class="eyebrow">Financial education · Early-stage initiative</div>
+          <h3>RupeeRani</h3>
+          <p>An independent financial-education initiative by Prajakta Mane, making everyday money decisions easier to understand.</p>
+          <p><strong>Under the RupeeRani umbrella:</strong></p>
+          <ul class="founder-list">
+            <li><strong><a href="https://github.com/praj-debug/fintech-product-analytics/tree/main/product-case-study/04-stockrani-founder-journey" target="_blank" rel="noopener noreferrer">StockRani</a></strong> — personal finance, savings, credit, debt, banking and investing for beginners.</li>
+            <li><strong>StockRani Decodes</strong> — explainers on financial products, fintech businesses and money-related news (content concept).</li>
+            <li><strong>StockRani Studio</strong> — career and professional resources for students and early-career professionals (planned).</li>
+          </ul>
+          <p>Built the brand foundation, content strategy and product roadmap, with growth and business-model ideas to validate.</p>
+          <div class="actions"><a class="btn primary" href="case-studies/rupeerani.html">Explore RupeeRani ↗</a><a class="btn" href="https://github.com/praj-debug/Rupeerani" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
         </article>
-        <article class="subbrand-card">
-          
-          <div><span class="tag">Financial explainers</span><h3>StockRani Decodes</h3><p>Clear explainers on financial products, fintech businesses and money-related news.</p><span class="status-label">Editorial concept</span></div>
+        <article class="founder-feature" id="side-quest" aria-labelledby="side-quest-heading">
+          <div class="eyebrow">Gifting business · Early-stage venture</div>
+          <h3 id="side-quest-heading">What To Gift? — The Gifting Store</h3>
+          <p>A personalised gifting business built from scratch by Prajakta Mane, helping people and companies find thoughtful gifts within a budget.</p>
+          <p><strong>What I built:</strong></p>
+          <ul class="founder-list">
+            <li>Preference-based gift finder and curated catalogue.</li>
+            <li>Saved shortlists, quantity controls and separate cart review.</li>
+            <li>Corporate gifting brief, brand positioning and initial pricing approach.</li>
+          </ul>
+          <p>From idea to working storefront prototype. Next steps: validate demand, finalise sourcing and fulfilment, and enable secure checkout and order management.</p>
+          <div class="actions"><a class="btn primary" href="https://praj-debug.github.io/What-to-Gift/" target="_blank" rel="noopener noreferrer">View storefront ↗</a><a class="btn" href="https://github.com/praj-debug/What-to-Gift" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
         </article>
       </div>
-      <p class="small-note founder-disclaimer">RupeeRani is an early-stage initiative. Planned workstreams and editorial concepts are labelled accordingly.</p>
-    </section>
-        <section id="side-quest" aria-labelledby="side-quest-heading">
-      <div class="section-head"><div><div class="eyebrow">Independent venture · Side quest</div><h2 id="side-quest-heading">What To Gift? — The Gifting Store</h2></div><p class="section-intro">An early-stage personalised gifting business built from scratch by Prajakta Mane.</p></div>
-      <article class="founder-feature">
-        <div class="founder-feature-copy">
-          <h3>From idea to working storefront</h3>
-          <p>I started with the problem of finding thoughtful gifts within a budget and developed a responsive storefront for personal and corporate gifting in India.</p>
-          <p><strong>What I built:</strong> a preference-based gift finder, curated catalogue, quantity controls, saved shortlists, a separate cart review and a corporate gifting brief. I also shaped the brand, initial calendar offer and pricing approach.</p>
-          <p><strong>Next steps:</strong> validate demand, finalise sourcing and fulfilment, and implement secure payment collection and order management. The storefront is currently a prototype, not a live checkout.</p>
-          <div class="founder-pills"><span>Zero-to-one product</span><span>E-commerce UX</span><span>Product positioning</span><span>Pricing &amp; GTM</span><span>HTML · CSS · JavaScript</span></div>
-          <div class="actions"><a class="btn primary" href="https://praj-debug.github.io/What-to-Gift/" target="_blank" rel="noopener noreferrer">View storefront ↗</a><a class="btn" href="https://github.com/praj-debug/What-to-Gift" target="_blank" rel="noopener noreferrer">View GitHub project ↗</a></div>
-        </div>
-      </article>
     </section>
     <section id="contact">
       <div class="contact"><div><div class="eyebrow" style="color:#d8ee91">Contact</div><h2>Have a product problem worth untangling?</h2><p>For product, product analytics, FinTech operations and collaboration conversations, email me or connect with me on LinkedIn.</p></div><div class="actions" style="margin:0"><a class="btn" href="mailto:prajumane114@gmail.com">Email Prajakta ↗</a><a class="btn" href="https://www.linkedin.com/in/prajaktamane114/" target="_blank" rel="noreferrer">Connect on LinkedIn ↗</a></div></div>
